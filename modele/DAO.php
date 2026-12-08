@@ -332,7 +332,7 @@ class DAO
      * @version: 2026-12-08
      */
     public function getLesTraces($idUtilisateur) {
-        
+      
     }
 
 
