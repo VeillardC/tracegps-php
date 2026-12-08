@@ -307,7 +307,16 @@ class DAO
      * @version: 2026-12-08
      */
     public function getToutesLesTraces() {
-
+        $txt_req = "Select id, dateDebut, dateFin, terminee, idUtilisateur from tracegps_traces order by id";
+        $req = $this->cnx->prepare($txt_req);
+        $req->execute();
+        $lesTraces = array();
+        while ($uneLigne = $req->fetch(PDO::FETCH_OBJ)) {
+            $lesTraces[] = new Trace($uneLigne->id, $uneLigne->dateDebut, $uneLigne->dateFin,
+                                    $uneLigne->terminee, $uneLigne->idUtilisateur);
+        }
+        $req->closeCursor();
+        return $lesTraces;
     }
 
 
@@ -323,7 +332,7 @@ class DAO
      * @version: 2026-12-08
      */
     public function getLesTraces($idUtilisateur) {
-
+        
     }
 
 
