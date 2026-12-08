@@ -46,6 +46,7 @@ $dao = new DAO();
 
 
 /**
+ * J)
  * @method: getToutesLesTraces()
  * Rôle : fournit la collection de toutes les traces de la base de données
  * @param: aucun
@@ -63,9 +64,11 @@ foreach ($lesTraces as $uneTrace)
  echo ($uneTrace->toString());
  echo ('<br>');
 }
+ 
 
 
 /**
+ * K)
  * @method: getLesTraces($idUtilisateur)
  * Rôle : fournit la collection des traces de l'utilisateur identifié par « $idUtilisateur »
  * @param: « $idUtilisateur » : identifiant de l'utilisateur dont on veut obtenir les traces
@@ -87,6 +90,7 @@ foreach ($lesTraces as $uneTrace)
 
 
 /**
+ * L)
  * @method: getLesTracesAutorisees($idUtilisateur)
  * Rôle : fournit la collection des traces que 
  * l'utilisateur identifié avec « $idUtilisateur » a le droit de consulter
@@ -121,6 +125,7 @@ foreach ($lesTraces as $uneTrace)
 
 
 /**
+ * M)
  * @method: creerUneTrace($uneTrace)
  * Rôle : enregistre la trace « $uneTrace » dans la table « tracegps_traces » et met à jour 
  * l'objet « $uneTrace » avec l'identifiant (auto_increment) qui a été attribué automatiquement 
@@ -158,6 +163,7 @@ else {
 
 
 /**
+ * N)
  * @method: supprimerUneTrace($idTrace)
  * Rôle : supprime la trace d'identifiant « $idTrace » dans la table « tracegps_traces », 
  * ainsi que tous ses points dans la table « tracegps_points »
@@ -182,6 +188,7 @@ else {
 
 
 /**
+ * O)
  * @method: terminerUneTrace($idTrace)
  * Rôle : enregistre la fin de la trace d'identifiant « $idTrace » dans la table « tracegps_traces » 
  * ainsi que la date de fin
@@ -213,6 +220,7 @@ echo ('<br>');
 
 
 /**
+ * H)
  * @method: creerUnPointDeTrace($unPointDeTrace)
  * Rôle : enregistre le point « $unPointDeTrace » dans la base de données
  * @param: « $unPointDeTrace » : le point de trace à enregistrer
