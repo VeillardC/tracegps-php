@@ -11,6 +11,17 @@
 // Développeur 3 : fichier DAO.test3.php
 // Développeur 4 : fichier DAO.test4.php
 
+// Développeur 4 : getToutesLesTraces, getLesTraces, getLesTracesAutorisees, creerUneTrace, supprimerUneTrace, terminerUneTrace, creerUnPointDeTrace
+
+// D. Gestion des traces
+	// getToutesLesTraces
+	// getLesTraces
+	// getLesTracesAutorisees
+	// creerUneTrace
+	// supprimerUneTrace
+	// terminerUneTrace
+	// creerUnPointDeTrace
+
 // Quelques conseils pour le travail collaboratif :
 // avant d'attaquer un cycle de développement (début de séance, nouvelle méthode, ...), faites un Pull pour récupérer
 // la dernière version du fichier.
