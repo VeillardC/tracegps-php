@@ -295,7 +295,134 @@ class DAO
     // --------------------------------------------------------------------------------------
     // début de la zone attribuée au développeur 4
     // --------------------------------------------------------------------------------------
+    
+    
+    /**
+     * J)
+     * @method: getToutesLesTraces()
+     * Rôle : fournit la collection de toutes les traces de la base de données
+     * @param: aucun
+     * @return: une collection d’instances de la classe « Trace »
+     * @author: veillardc
+     * @version: 2026-12-08
+     */
+    public function getToutesLesTraces() {
 
+    }
+
+
+
+
+    /**
+     * K)
+     * @method: getLesTraces($idUtilisateur)
+     * Rôle : fournit la collection des traces de l'utilisateur identifié par « $idUtilisateur »
+     * @param: « $idUtilisateur » : identifiant de l'utilisateur dont on veut obtenir les traces
+     * @return: une collection d’instances de la classe « Trace »
+     * @author: veillardc
+     * @version: 2026-12-08
+     */
+    public function getLesTraces($idUtilisateur) {
+
+    }
+
+
+
+
+
+
+    /**
+     * L)
+     * @method: getLesTracesAutorisees($idUtilisateur)
+     * Rôle : fournit la collection des traces que 
+     * l'utilisateur identifié avec « $idUtilisateur » a le droit de consulter
+     * @param:  « $idUtilisateur » : identifiant de l'utilisateur dont on veut 
+     * obtenir les traces qu'il peut consulter
+     * @return: une collection d’instances de la classe « Trace »
+     * @author: veillardc
+     * @version: 2026-12-08
+     */
+    public function getLesTracesAutorisees($idUtilisateur) {
+
+    }
+
+
+
+
+
+
+    /**
+     * M)
+     * @method: creerUneTrace($uneTrace)
+     * Rôle : enregistre la trace « $uneTrace » dans la table « tracegps_traces » et met à jour 
+     * l'objet « $uneTrace » avec l'identifiant (auto_increment) qui a été attribué automatiquement 
+     * par le SGBD
+     * @param: « $uneTrace » : la trace à enregistrer
+     * @return: un booléen
+     * - « true » si l'enregistrement s'est bien passé
+     * - « false » sinon
+     * @author: veillardc
+     * @version: 2026-12-08
+     */
+    public function creerUneTrace($uneTrace) {
+
+    }
+
+
+
+
+    /**
+     * N)
+     * @method: supprimerUneTrace($idTrace)
+     * Rôle : supprime la trace d'identifiant « $idTrace » dans la table « tracegps_traces », 
+     * ainsi que tous ses points dans la table « tracegps_points »
+     * @param: « $idTrace » : l'identifiant de la trace à supprimer
+     * @return: un booléen
+     * - « true » si la suppression s'est bien passée
+     * - « false » sinon
+     * @author: veillardc
+     * @version: 2026-12-08
+     */
+    public function supprimerUneTrace($idTrace) {
+
+    }
+
+
+
+
+    /**
+     * O)
+     * @method: terminerUneTrace($idTrace)
+     * Rôle : enregistre la fin de la trace d'identifiant « $idTrace » dans la table « tracegps_traces » 
+     * ainsi que la date de fin
+     * @param: « $idTrace » : l'identifiant de la trace à terminer
+     * @return: un booléen
+     * - « true » si la modification s'est bien passée
+     * - « false » sinon
+     * @author: veillardc
+     * @version: 2026-12-08
+     */
+    public function terminerUneTrace($idTrace) {
+
+    }
+
+
+
+
+    /**
+     * H)
+     * @method: creerUnPointDeTrace($unPointDeTrace)
+     * Rôle : enregistre le point « $unPointDeTrace » dans la base de données
+     * @param: « $unPointDeTrace » : le point de trace à enregistrer
+     * @return: un booléen
+     * - « true » si l'enregistrement s'est bien passé
+     * - « false » sinon
+     * @author: veillardc
+     * @version: 2026-12-08
+     */
+    public function creerUnPointDeTrace($unPointDeTrace) {
+
+    }
 
 
 } // fin de la classe DAO
